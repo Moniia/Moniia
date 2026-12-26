@@ -36,3 +36,8 @@ header{height:auto;gap:6px;padding-block:16px}
 .start-recommendation{padding:20px}
 .start-recommendation h3{font-size:20px}
 }
+/* Keep the entire device group between the baked-in header and navigation. */
+.hero .visual{min-height:0;width:100%;max-width:900px;aspect-ratio:365/264;align-self:center;justify-self:center;mask-image:linear-gradient(to left,transparent,#000 5%);overflow:hidden}
+.hero .visual>img{width:150.68%;top:-11.36%;left:0;transform:none;clip-path:none;mask-image:linear-gradient(transparent 8.75%,#000 10.1%,#000 81%,transparent 85.4%)}
+.hero .hero-reflection{display:none}
+@media(max-width:900px){.hero .visual{max-width:610px;margin:20px auto 0}}

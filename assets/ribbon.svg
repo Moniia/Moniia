@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 571 100">
+<title>Weberooz</title>
+<defs>
+<linearGradient id="face" x2=".28" y2="1"><stop stop-color="#08a5ff"/><stop offset="1" stop-color="#0844ff"/></linearGradient>
+<linearGradient id="fold" x2=".2" y2="1"><stop stop-color="#0b49ec"/><stop offset="1" stop-color="#001979"/></linearGradient>
+<path id="e" d="M56 64H10C8 93 40 96 51 82M10 64C11 32 55 32 56 64"/>
+</defs>
+<g fill="none" stroke-width="31" stroke-linecap="round">
+<path stroke="url(#fold)" d="M36 82L63 43M89 82L113 50"/>
+<path stroke="url(#face)" d="M17 40L36 82M63 43L89 82"/>
+</g>
+<circle fill="#ffac12" cx="113" cy="17" r="15"/>
+<g fill="none" stroke="#051230" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+<use href="#e" x="130"/>
+<circle cx="233" cy="66" r="24"/>
+<path d="M209 14V66"/>
+<use href="#e" x="269" stroke="#144fff"/>
+<path d="M347 90V65Q347 42 369 42"/>
+<circle cx="404" cy="66" r="24"/><circle cx="473" cy="66" r="24"/>
+</g><path d="M519 42H559L519 90H560" stroke="#051230" fill="none" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
